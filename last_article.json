@@ -468,5 +468,30 @@
     "id": "https://osp.io/?p=14489",
     "title": "删之前先告诉你代价：这个用 Claude Code 写的 macOS 磁盘清理工具，把「清缓存」变成一道选择题",
     "link": "https://osp.io/archives/14489"
+  },
+  {
+    "id": "https://osp.io/?p=15573",
+    "title": "ARTEX 源码被删之后，攻击者手里那份还在跑",
+    "link": "https://osp.io/archives/15573"
+  },
+  {
+    "id": "https://osp.io/?p=15574",
+    "title": "把你家画成 3D：Home Assistant 里长出一个会算阳光的实景面板",
+    "link": "https://osp.io/archives/15574"
+  },
+  {
+    "id": "https://osp.io/?p=15561",
+    "title": "DeepSeek 官网 JS 里的 Cyber 通道与开放权重的攻防账",
+    "link": "https://osp.io/archives/15561"
+  },
+  {
+    "id": "https://osp.io/?p=15564",
+    "title": "OpenAI 和 Cisco 开源 Shirudo：用 eBPF 给漏洞打临时补丁，AI Agent 现写代码挡住攻击",
+    "link": "https://osp.io/archives/15564"
+  },
+  {
+    "id": "https://osp.io/?p=14566",
+    "title": "Claude 给 123 个开源库写完 1.8 亿行形式化证明",
+    "link": "https://osp.io/archives/14566"
   }
 ]
