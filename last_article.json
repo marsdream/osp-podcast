@@ -508,5 +508,15 @@
     "id": "https://osp.io/?p=15584",
     "title": "蚂蚁开源 Ming-Image-0.2-Design：图像生成开始卷「设计稿」，而不是卷「画」",
     "link": "https://osp.io/archives/15584"
+  },
+  {
+    "id": "https://osp.io/?p=15612",
+    "title": "Frigate 0.18：把 AI 摄像头识别搬回家，还顺手修了一个 RCE",
+    "link": "https://osp.io/archives/15612"
+  },
+  {
+    "id": "https://osp.io/?p=15603",
+    "title": "开源与闭源模型，走在两条不同的增长曲线上",
+    "link": "https://osp.io/archives/15603"
   }
 ]
