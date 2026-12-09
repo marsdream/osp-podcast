@@ -543,5 +543,25 @@
     "id": "https://osp.io/?p=15620",
     "title": "4B 的小模型，把深度研究智能体的成本打到了 17 美元",
     "link": "https://osp.io/archives/15620"
+  },
+  {
+    "id": "https://osp.io/?p=15673",
+    "title": "Cloudflare 把浏览器引擎塞进 Workers，Kitesurf 开源后 AI 爬虫的成本结构变了",
+    "link": "https://osp.io/archives/15673"
+  },
+  {
+    "id": "https://osp.io/?p=15662",
+    "title": "插上 U 盘就能拿 root，但官方到现在都没给这个漏洞打分",
+    "link": "https://osp.io/archives/15662"
+  },
+  {
+    "id": "https://osp.io/?p=15664",
+    "title": "WordPress 核心还在 PHP 7.4 打底，Contact Form 7 已经把门槛抬到 8.3",
+    "link": "https://osp.io/archives/15664"
+  },
+  {
+    "id": "https://osp.io/?p=11418",
+    "title": "Cloudflare 开源安全审计 skill：用 AI 给 AI 代码做「体检」",
+    "link": "https://osp.io/archives/11418"
   }
 ]
