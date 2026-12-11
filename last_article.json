@@ -563,5 +563,20 @@
     "id": "https://osp.io/?p=11418",
     "title": "Cloudflare 开源安全审计 skill：用 AI 给 AI 代码做「体检」",
     "link": "https://osp.io/archives/11418"
+  },
+  {
+    "id": "https://osp.io/?p=15716",
+    "title": "MiniMax 开源 MFlashKV：把 KV cache 从 HBM 搬到 SSD，每 GB 成本降 99.4%",
+    "link": "https://osp.io/archives/15716"
+  },
+  {
+    "id": "https://osp.io/?p=10129",
+    "title": "你的AI又失忆了？试试这个开源记忆系统，一周怒砍5万星",
+    "link": "https://osp.io/archives/10129"
+  },
+  {
+    "id": "https://osp.io/?p=15672",
+    "title": "1.2K+ Star 的 Inkstone，把笔记塞进 Cloudflare Workers",
+    "link": "https://osp.io/archives/15672"
   }
 ]
