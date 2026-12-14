@@ -578,5 +578,25 @@
     "id": "https://osp.io/?p=15672",
     "title": "1.2K+ Star 的 Inkstone，把笔记塞进 Cloudflare Workers",
     "link": "https://osp.io/archives/15672"
+  },
+  {
+    "id": "https://osp.io/?p=15737",
+    "title": "48K+ Star 的 DSH Go，把 AI Agent 运行时装进了手机",
+    "link": "https://osp.io/archives/15737"
+  },
+  {
+    "id": "https://osp.io/?p=15725",
+    "title": "别再按 Star 数挑入门项目了，这几个仓库的正确打开顺序才是关键",
+    "link": "https://osp.io/archives/15725"
+  },
+  {
+    "id": "https://osp.io/?p=15726",
+    "title": "Zed 把 GPUI 拆成了独立仓库，Rust UI 框架的治理实验",
+    "link": "https://osp.io/archives/15726"
+  },
+  {
+    "id": "https://osp.io/?p=15707",
+    "title": "1707 个检查点摆在你面前：Ai2 把「模型是怎么学出来的」做成了可下载商品",
+    "link": "https://osp.io/archives/15707"
   }
 ]

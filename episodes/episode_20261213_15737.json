@@ -1,0 +1,11 @@
+{
+  "id": "20261213_15737",
+  "title": "48K+ Star 的 DSH Go，把 AI Agent 运行时装进了手机",
+  "link": "https://osp.io/archives/15737",
+  "date": "2026-12-13T07:00:00",
+  "audio_file": "episode_20261213_15737.mp3",
+  "file_size_kb": 5108,
+  "num_segments": 27,
+  "has_intro_outro": true,
+  "script": "{\"podcast_transcripts\":[{\"speaker_id\":0,\"dialog\":\"大家好，欢迎来到开源派！今天咱们聊一个特别炸裂的项目，一个多月时间，从一千星直接飙到四万八千星，而且是个手机App。\"},{\"speaker_id\":1,\"dialog\":\"对，就是这个 DSH Go，个人开发者做的 DeepSeek Harness 手机客户端。说白了就是把那个 AI Agent 运行时直接装到安卓手机上跑，免 Root、免 Termux，自带 Linux 环境。\"},{\"speaker_id\":0,\"dialog\":\"等等等等，我捋一下啊。所以它不是调 API 那种壳子应用，是真的把运行时塞进手机里跑？\"},{\"speaker_id\":1,\"dialog\":\"没错，而且是 Flutter 写的，安卓八以上就能用。更妙的是，它还能遥控你电脑上那份 DSH，电脑上跑重活，手机上随时插话打断、审批确认。\"},{\"speaker_id\":0,\"dialog\":\"这个形态太对了！你知道吗，PC 上的 Agent 环境天然就是终端、IDE、SSH 管道，适配嘛。但手机上谁开终端啊，但人一直在刷手机。\"},{\"speaker_id\":1,\"dialog\":\"对对对，这就是为什么我觉得这是目前这条赛道最接近日常使用的方案。Agent 在算力充足的地方执行，人在随手可达的地方盯着。\"},{\"speaker_id\":0,\"dialog\":\"那这个项目的增长速度也太猛了吧？从时间线看，八月官方放出 deepseek-harness，十月二十五号 DSH Go 仓库建起来，三十号公测当天就拿 Trendshift 全语言日榜第一。\"},{\"speaker_id\":1,\"dialog\":\"确实紧凑。到十二月十号已经发到 v1.8.2 了，一个多月，四万八千星涨完。不过你再看另一组数字——两千零九十九个 fork，未关闭 issue 以千计。\"},{\"speaker_id\":0,\"dialog\":\"issue 和 fork 一个量级，这说明了什么？\"},{\"speaker_id\":1,\"dialog\":\"fork 多说明「我改一版自己用」，issue 多说明「我装上就炸了」。安卓碎片化，加一套自己编译的 Linux 环境，再加一个还在快速迭代的 agent 运行时——这组合不"
+}
