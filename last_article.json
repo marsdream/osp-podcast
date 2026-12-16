@@ -593,5 +593,25 @@
     "id": "https://osp.io/?p=15707",
     "title": "1707 个检查点摆在你面前：Ai2 把「模型是怎么学出来的」做成了可下载商品",
     "link": "https://osp.io/archives/15707"
+  },
+  {
+    "id": "https://osp.io/?p=15756",
+    "title": "Ubuntu 24.04 LTS 首个后量子密码 PPA 开放测试：OpenSSL 3.5 把 ML-KEM 混合密钥交换带进 Noble",
+    "link": "https://osp.io/archives/15756"
+  },
+  {
+    "id": "https://osp.io/?p=15746",
+    "title": "PixelSmash：一个 50KB 视频文件，如何让 FFmpeg 的整条下游链一起中招",
+    "link": "https://osp.io/archives/15746"
+  },
+  {
+    "id": "https://osp.io/?p=15745",
+    "title": "LibreOffice 月下载逼近 600 万，但那个里程碑 TDF 没说是什么",
+    "link": "https://osp.io/archives/15745"
+  },
+  {
+    "id": "https://osp.io/?p=15738",
+    "title": "八年，把《大富翁4》的存档格式逆向成可编译源码",
+    "link": "https://osp.io/archives/15738"
   }
 ]
