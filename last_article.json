@@ -628,5 +628,30 @@
     "id": "https://osp.io/?p=15755",
     "title": "把 iPhone 的系统塞进安卓 App：iDroid 让原生 iOS 27.2.1 跑在安卓机上",
     "link": "https://osp.io/archives/15755"
+  },
+  {
+    "id": "https://osp.io/?p=15790",
+    "title": "VirtualBox 疑似走到终点：长期开发者称已无人能更新官方仓库，前团队在评估 fork",
+    "link": "https://osp.io/archives/15790"
+  },
+  {
+    "id": "https://osp.io/?p=15782",
+    "title": "美国要给开源模型下载装「摄像头」：TRACE Act 草案全文拆解",
+    "link": "https://osp.io/archives/15782"
+  },
+  {
+    "id": "https://osp.io/?p=15781",
+    "title": "OpenWrt 缩短安全支持：只维护一条稳定分支，24.10 已 EOL",
+    "link": "https://osp.io/archives/15781"
+  },
+  {
+    "id": "https://osp.io/?p=15796",
+    "title": "A Raspberry Pi 5 Home Assistant Hub That Won’t Eat Its SD Card",
+    "link": "https://osp.io/archives/15796"
+  },
+  {
+    "id": "https://osp.io/?p=15774",
+    "title": "geo-sleuth：给 AI Agent 装上「地理眼」，一张无文字照片定位到 2 米",
+    "link": "https://osp.io/archives/15774"
   }
 ]
