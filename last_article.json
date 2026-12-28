@@ -693,5 +693,15 @@
     "id": "https://osp.io/?p=15821",
     "title": "把老家 1:1 搬进《我的世界》， Arnis 已经能生成「活的」城市",
     "link": "https://osp.io/archives/15821"
+  },
+  {
+    "id": "https://osp.io/?p=15894",
+    "title": "蚂蚁百灵把 Ling-3.3-flash 权重放出来了，560B 多模态 MoE，1M 上下文，还附赠一个草稿模型",
+    "link": "https://osp.io/archives/15894"
+  },
+  {
+    "id": "https://osp.io/?p=15872",
+    "title": "浏览器标签页里跑起 Android 17：有人把 Linux 内核编译成了 WebAssembly",
+    "link": "https://osp.io/archives/15872"
   }
 ]
