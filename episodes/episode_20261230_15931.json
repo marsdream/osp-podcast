@@ -1,0 +1,11 @@
+{
+  "id": "20261230_15931",
+  "title": "把 DeepSeek Harness 和 Codex 摆在一起看，输在治理，不在架构",
+  "link": "https://osp.io/archives/15931",
+  "date": "2026-12-30T07:00:00",
+  "audio_file": "episode_20261230_15931.mp3",
+  "file_size_kb": 5347,
+  "num_segments": 24,
+  "has_intro_outro": true,
+  "script": "{\"podcast_transcripts\":[{\"speaker_id\":0,\"dialog\":\"大家好，欢迎来到开源派！今天咱们要聊一个特别有意思的话题——同样是开源智能体运行时，DeepSeek Harness 和 OpenAI 的 Codex，到底谁更厉害？你猜结果可能和你想的完全相反。\"},{\"speaker_id\":1,\"dialog\":\"哎，这个话题确实有意思。你知道吗，我第一眼看到星数的时候也惊了——DeepSeek Harness 三十万星，Codex 才十四万，感觉 Harness 直接碾压了。但仔细一扒，发现事情没那么简单。\"},{\"speaker_id\":0,\"dialog\":\"对对对，星数这东西有时候会骗人。那咱们先说说这俩项目的时间账吧，我记得 Codex 好像更早？\"},{\"speaker_id\":1,\"dialog\":\"没错，Codex 仓库是 2025 年 4 月建的，到现在一年八个多月了。而 DeepSeek Harness 呢？2026 年 8 月才建仓，才四个半月。你想想，四个月攒三十万星，确实猛，但背后是两套完全不同的时间账。\"},{\"speaker_id\":0,\"dialog\":\"那贡献者结构呢？这个应该能看出点门道吧。\"},{\"speaker_id\":1,\"dialog\":\"关键就在这。Codex 有大约 786 个贡献者，open issue 挂着 3.1 万条，版本都走到 0.181 的 alpha 通道了。而 Harness 呢？贡献者只有六十多人，提交高度集中在少数人手里。更绝的是，Harness 把 GitHub 的 issue 功能整个关掉了，has_issues 是 false，反馈全靠 Discussions 和 Discord。\"},{\"speaker_id\":0,\"dialog\":\"啊？连公开问题列表都不维护？那外部贡献者想提个建议、留个被驳回的提案都没地方去啊。\"},{\"speaker_id\":1,\"dialog\":\"对，治理成熟度这块，说实话谈不上。但我觉得最大的鸿沟还不是这个，是安全治理。\"},{\"speaker_id\":0,\"dialog\":\"安全治理？你展开讲讲，这块我特别关心。\"},{\"speaker_id\":1,\"dialog\":\"你看 Harness 自己的 SAFETY.md 写得特"
+}

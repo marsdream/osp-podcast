@@ -703,5 +703,30 @@
     "id": "https://osp.io/?p=15872",
     "title": "浏览器标签页里跑起 Android 17：有人把 Linux 内核编译成了 WebAssembly",
     "link": "https://osp.io/archives/15872"
+  },
+  {
+    "id": "https://osp.io/?p=15931",
+    "title": "把 DeepSeek Harness 和 Codex 摆在一起看，输在治理，不在架构",
+    "link": "https://osp.io/archives/15931"
+  },
+  {
+    "id": "https://osp.io/?p=15944",
+    "title": "黄仁勋走了又回来：美国开源模型生态的单点故障还在",
+    "link": "https://osp.io/archives/15944"
+  },
+  {
+    "id": "https://osp.io/?p=15916",
+    "title": "Google 把 Agent Skills 变成了产品：背后那套「软件工程纪律」",
+    "link": "https://osp.io/archives/15916"
+  },
+  {
+    "id": "https://osp.io/?p=15917",
+    "title": "YuE2：AI 音乐生成终于有了「乐谱」这个中间层，开源 1.4 万星",
+    "link": "https://osp.io/archives/15917"
+  },
+  {
+    "id": "https://osp.io/?p=15906",
+    "title": "定时任务守护程序 anacron 被投毒 12 个月，后门藏在错误提示字符串里",
+    "link": "https://osp.io/archives/15906"
   }
 ]
