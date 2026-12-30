@@ -9,6 +9,14 @@
     <itunes:author>开源派</itunes:author>
     <itunes:image href="https://img.osp.io/podcastcover.png" />
     <item>
+      <title>把 DeepSeek Harness 和 Codex 摆在一起看，输在治理，不在架构</title>
+      <description>把 DeepSeek Harness 和 Codex 摆在一起看，输在治理，不在架构</description>
+      <pubDate>2026-12-30T07:00:00</pubDate>
+      <enclosure url="https://podcast.herebuy.us/episodes/episode_20261230_15931.mp3" type="audio/mpeg" length="5476076" />
+      <link>https://osp.io/archives/15931</link>
+      <itunes:image href="https://img.osp.io/podcastcover.png" />
+    </item>
+    <item>
       <title>48K+ Star 的 DSH Go，把 AI Agent 运行时装进了手机</title>
       <description>48K+ Star 的 DSH Go，把 AI Agent 运行时装进了手机</description>
       <pubDate>2026-12-13T07:00:00</pubDate>
