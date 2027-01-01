@@ -723,5 +723,25 @@
     "id": "https://osp.io/?p=15906",
     "title": "定时任务守护程序 anacron 被投毒 12 个月，后门藏在错误提示字符串里",
     "link": "https://osp.io/archives/15906"
+  },
+  {
+    "id": "https://osp.io/?p=15969",
+    "title": "Meta 开源 Stem Fission 把一首歌拆成四轨，人耳盲听与真录音无显著差异",
+    "link": "https://osp.io/archives/15969"
+  },
+  {
+    "id": "https://osp.io/?p=15970",
+    "title": "没有 API 的网站，正在被逆向成能跑的客户端",
+    "link": "https://osp.io/archives/15970"
+  },
+  {
+    "id": "https://osp.io/?p=15960",
+    "title": "LearnGraph 把「我想学 X」变成一张会生长的知识图谱",
+    "link": "https://osp.io/archives/15960"
+  },
+  {
+    "id": "https://osp.io/?p=15959",
+    "title": "5 美元 ESP32-S3 跑 4G/5G：NoModem 把基带搬进了软件",
+    "link": "https://osp.io/archives/15959"
   }
 ]
